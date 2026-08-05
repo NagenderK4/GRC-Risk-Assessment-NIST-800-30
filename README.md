@@ -1,6 +1,4 @@
-# GRC-Risk-Assessment-NIST-800-30
-A practical Risk Assessment and Risk Register based on NIST SP 800-30 guidelines.
-#  NIST SP 800-30 Risk Assessment & Risk Register
+# NIST SP 800-30 Risk Assessment & Risk Register
 
 ##  Project Overview
 This project demonstrates a practical Risk Assessment performed for a hypothetical e-commerce platform (**Techworx Solutions**). The assessment follows the **NIST SP 800-30 Rev. 1** framework (*Conducting Risk Assessments*) to identify, analyze, and document organizational IT risks.
@@ -10,7 +8,7 @@ This project demonstrates a practical Risk Assessment performed for a hypothetic
 ##  Methodology & Scope
 - **Framework**: NIST SP 800-30 Rev. 1
 - **Scope**: Internal network, Customer Data (PII/Payment info), and Web Infrastructure.
-- **Risk Calculation**: $\text{Risk Level} = \text{Likelihood} \times \text{Impact}$ (Scaled 1–5).
+- **Risk Calculation**: Risk Level = Likelihood X Impact (Scaled 1–5).
 
 ---
 
