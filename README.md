@@ -15,7 +15,7 @@ This project demonstrates a practical Risk Assessment performed for a hypothetic
 ##  Risk Register Matrix
 
 | Risk ID | Asset / System | Threat Event | Vulnerability | Likelihood (1-5) | Impact (1-5) | Risk Score | Planned Mitigation |
-| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| :--- | :-- | :--- | :--- | :---: | :---: | :---: | :--- |
 | **RISK-01** | E-commerce DB | Ransomware attack via phishing | Lack of Multi-Factor Authentication (MFA) | 4 | 5 | **20 (High)** | Enforce MFA across all administrative accounts; implement immutable backups. |
 | **RISK-02** | Web Server | SQL Injection (SQLi) breach | Unsanitized user inputs on checkout form | 3 | 4 | **12 (Medium)** | Deploy Web Application Firewall (WAF); patch input validation routines. |
 | **RISK-03** | Cloud Storage | Publicly exposed S3 bucket | Misconfigured access permissions | 3 | 4 | **12 (Medium)** | Implement automated cloud posture management (CSPM) and enforce bucket privacy policies. |
