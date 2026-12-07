@@ -1,9 +1,5 @@
 # 🛡️ NIST SP 800-30 Risk Assessment & Risk Register
 
-![Framework](https://img.shields.io/badge/Framework-NIST_SP_800--30_Rev._1-blue?style=flat-square)
-![Controls](https://img.shields.io/badge/Controls-NIST_CSF_2.0_%7C_SP_800--53_Rev._5-informational?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)
-
 A practical Governance, Risk, and Compliance (GRC) risk assessment for a hypothetical e-commerce organization (**Techworx Solutions**), conducted in accordance with **NIST SP 800-30 Rev. 1** (*Guide for Conducting Risk Assessments*). Recommended remediation controls are mapped to **NIST Cybersecurity Framework (CSF) 2.0** and **NIST SP 800-53 Rev. 5**.
 
 > **Disclaimer:** *Techworx Solutions is a fictional scenario created for learning and portfolio purposes. All assets, ratings, and findings are illustrative assumptions rather than data from a real organization.*
